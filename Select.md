@@ -12,7 +12,7 @@ The `.select()` method can receive:
 ### Examples
 
 #### Markdown
-Both of the following generates the same result for building with marked column names.
+Both of the following generates the same result for building with [column markdown](https://github.com/augustoccesar/QueryBuilder/wiki/Column#markdown).
 ```java
 .select("{u}id", "{u}name{custom_alias}", "{u}age", "{u}gender")
 .select(Column.multiColumns("u", "id", "name{custom_alias}", "age", "gender"))
