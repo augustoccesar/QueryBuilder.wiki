@@ -4,9 +4,9 @@ To build the `SELECT` clause, you have to use the `.select()` method in QueryBui
 
 The `.select()` method can receive: 
 - `String`(column using the markdown for it); 
-- `Column` instance; 
-- `SelectBuilder`(nested subquery); 
-- `Aggregation` instance; 
+- [`Column`](https://github.com/augustoccesar/QueryBuilder/wiki/Column) instance; 
+- [`SelectBuilder`](https://github.com/augustoccesar/QueryBuilder/wiki/SelectBuilder)(nested subquery); 
+- [`Aggregation`](https://github.com/augustoccesar/QueryBuilder/wiki/Aggregation) instance; 
 - `MutableList`(built using `Column.multiColumns()`).
 
 ### Examples
