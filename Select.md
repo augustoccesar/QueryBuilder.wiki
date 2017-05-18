@@ -22,7 +22,7 @@ Both of the following generates the same result for building with marked column 
 This is used more inside the library, is not recommended to use to build the queries
 because is very verbose and tedious, but can be useful for some automated query builders.
 
-For `Column` constructors, please check its page.
+For `Column` constructors, please check its [own page](https://github.com/augustoccesar/QueryBuilder/wiki/Column).
 ```java
 .select(new Column("u", "name", false))
 ```
